@@ -346,6 +346,7 @@ final class AppModel {
                 }
             } else {
                 selectedID = nil
+                monitorOpen = false
             }
         }
     }

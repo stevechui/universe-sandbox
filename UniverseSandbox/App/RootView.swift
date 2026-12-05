@@ -48,7 +48,10 @@ struct RootView: View {
             }
         }
         .animation(.spring(duration: 0.35), value: model.banner)
-        .inspector(isPresented: $model.monitorOpen) {
+        // Only shown while a body is selected (also overrides macOS window-state restoration at launch).
+        .inspector(isPresented: Binding(
+            get: { model.monitorOpen && model.selectedID != nil },
+            set: { model.monitorOpen = $0 })) {
             MonitorView(model: model)
                 .inspectorColumnWidth(min: 340, ideal: 400, max: 520)
                 .presentationDetents([.medium, .large])
