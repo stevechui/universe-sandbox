@@ -10,6 +10,9 @@ Native iPhone/iPad port of the web app described in
    For a real device, set your Team under *Signing & Capabilities* and change the bundle id
    (`com.universesandbox.app`) to one you own.
 
+3. **Mac:** the same target runs natively on macOS 14+ via Mac Catalyst. Pick **My Mac** as the run
+   destination and Run. Trackpad: pinch or scroll to zoom, click-drag to pan, double-click to track a body.
+
 Physics/catalog unit tests: `cd Packages/UniverseCore && swift test`
 
 ## Layout

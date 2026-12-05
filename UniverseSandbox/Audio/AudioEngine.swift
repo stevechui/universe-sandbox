@@ -1,4 +1,5 @@
 import AVFoundation
+import CoreAudio
 import os
 
 /// Synthesized "Space Jazz" loop and astrophysics sound effects (no audio assets required).
